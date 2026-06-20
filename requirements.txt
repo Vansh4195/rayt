@@ -1,0 +1,5 @@
+# Runtime: NumPy only. PNG output uses stdlib zlib/struct (no Pillow).
+numpy>=1.21
+
+# Dev/test only (not needed to render):
+pytest>=7.0

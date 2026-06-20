@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rayt"
+version = "0.1.0"
+description = "A from-scratch, vectorized ray tracer in pure Python + NumPy (PNG output via stdlib zlib, no Pillow)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Vansh Singh" }]
+keywords = ["raytracer", "rendering", "numpy", "graphics", "path-tracing", "png"]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/Vansh4195/rayt"
+
+[project.scripts]
+rayt = "rayt.cli:main"
+
+[tool.setuptools]
+packages = ["rayt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
